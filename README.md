@@ -1,123 +1,83 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:143C6E,100:1E90FF&height=220&section=header&text=Shravya%20D%20S&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Information%20Science%20Engineer&descAlignY=58&descSize=20" />
-
-<br/>
-
-<a href="https://www.linkedin.com/in/shravya-ds"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:shravyasaliyan44@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/ShravyaDS"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=1E90FF&center=true&vCenter=true&width=600&lines=Aspiring+Java+Backend+Developer;Building+Clean%2C+Scalable+Backend+Systems;Turning+Coffee+into+Code+%E2%98%95" alt="Typing SVG" />
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=180&section=header&text=Shravya%20D%20S&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Java%20%26%20Web%20Developer%20%7C%20Information%20Science%20Graduate%20(2026)&descAlignY=58&descSize=16" width="100%" />
 </div>
 
-<br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shravyasaliyan44@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
-## 👩‍💻 About Me
+---
 
-- 🎓 B.E. in Information Science & Engineering — Canara Engineering College *(CGPA: 8.2)*
-- 💼 Currently a **Java Full Stack Intern** @ Pentagon Space, Bengaluru
-- 🎯 Seeking opportunities as a **Software Developer / Java Backend Developer**
-- 🌱 Deepening my skills in Spring Boot, REST APIs & System Design
-- 🏆 Global Rank **596** — TCS CodeVita Season 13
-- ⚡ Fun fact: I like breaking things down into clean, obfuscation-safe logic
+### 👩‍💻 About Me
 
-## 🛠️ Tech Stack
+- 🎓 **B.E. in Information Science and Engineering** — Canara Engineering College, Mangaluru *(2026 | CGPA: 8.2/10)*
+- 💼 **Web Developer Intern** at **The House of Vrindavan** *(Aug 2026 – Nov 2026)* — Built and maintained a responsive corporate gifting web platform and implemented technical SEO (metadata, sitemaps, indexing).
+- 💻 **Java Full Stack Intern** at **Pentagon Space**, Bengaluru *(Jan 2026 – May 2026)* — Hands-on development with Core Java, OOP, SQL, JDBC, Hibernate, HTML5, CSS3, and JavaScript.
+- 🏆 **Global Rank 596** in **TCS CodeVita Season 13**
+- 🎯 Actively seeking entry-level **Software Developer / Java Developer / Web Developer** roles in Bengaluru and across India.
 
-<div align="center">
+---
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+### 🛠️ Technical Skills
 
-</div>
+**Languages & Core Concepts**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python_(Intermediate)-3776AB?style=flat-square&logo=python&logoColor=white)
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-4B5563?style=flat-square)
+![OOP](https://img.shields.io/badge/OOP-1F2937?style=flat-square)
+![DBMS](https://img.shields.io/badge/DBMS_%26_SDLC-374151?style=flat-square)
 
-## 🚀 Featured Projects
+**Java & Database Technologies**  
+![JDBC](https://img.shields.io/badge/JDBC-007396?style=flat-square&logo=java&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Web Technologies & Tools**  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
-### 🔐 [VaultNote](https://github.com/ShravyaDS/VaultNote)
-Secure note storage system with custom obfuscation (split + reverse) before persistence, built end-to-end with tests and docs.
+---
 
-`Java` `JDBC` `MySQL`
+### 🚀 Featured Projects
 
-</td>
-<td width="50%" valign="top">
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[VaultNote](https://github.com/ShravyaDS/VaultNote)** | Java note management system that splits note content across three database columns upon storage and reconstructs it securely during retrieval. | `Java` `JDBC` `MySQL` |
+| **LexiMind** | Machine learning tool for dyslexia support that preprocesses handwritten text, converts handwriting via Microsoft TrOCR, corrects spelling/grammar via NLP, and includes a special education School Locator. | `Python` `OpenCV` `TrOCR` `NLP` |
+| **Sony Cart** | Responsive electronics e-commerce web application featuring product filtering, sorting, and persistent cart/wishlist storage via browser `localStorage`. | `HTML5` `CSS3` `JavaScript` |
 
-### 🧠 [LexiMind](https://github.com/ShravyaDS/LexiMind)
-Assistive ML tool extracting handwritten text via Tesseract OCR and correcting it with NLP for dyslexia support.
+---
 
-`Python` `OCR` `NLP` `ML`
+### 🏆 Certifications & Achievements
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- 🏅 **TCS CodeVita Season 13** — Secured **Global Rank 596**
+- ☕ **NPTEL** — Programming in Java
+- 🗄️ **CodeChef** — SQL Fundamentals & HTML/CSS Certifications
+- 📊 **Coursera** — Data Visualization in Tableau
+- 🤖 **NxtWave** — Generative AI Workshop
+- 🤝 **National Service Scheme (NSS)** — Active Volunteer & Coordinator
 
-### 🩸 [Blood Bank Management System](https://github.com/ShravyaDS/BloodBank)
-Full-stack app to manage donors, recipients, and live blood inventory tracking.
+---
 
-`Java` `SQL` `MySQL` `PostgreSQL` `HTML/CSS/JS`
+### 📊 GitHub Activity
 
-</td>
-<td width="50%" valign="top">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ShravyaDS&show_icons=true&theme=default&hide_border=true" height="165" alt="ShravyaDS GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShravyaDS&layout=compact&theme=default&hide_border=true" height="165" alt="Top Languages" />
+</p>
 
-### 🌟 More on my profile
-Check out my pinned repositories for additional projects and experiments.
+---
 
-[![View Repos](https://img.shields.io/badge/View_All_Repos-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShravyaDS?tab=repositories)
-
-</td>
-</tr>
-</table>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ShravyaDS&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ShravyaDS&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShravyaDS&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-
-</div>
-
-## 🏆 Certifications & Achievements
-
-| 🏅 Achievement | Details |
-|---|---|
-| TCS CodeVita Season 13 | Global Rank **596** |
-| KSCST | Selected for project sponsorship |
-| Mini Project Expo (Women Shield) | 🥈 2nd Place, Canara Engineering College |
-| NPTEL | Java Programming Certification |
-| CodeChef | SQL Fundamentals Certification |
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/shravya-ds"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:shravyasaliyan44@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/ShravyaDS"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-<br/><br/>
-
-<i>Thanks for stopping by — always open to collaborating on backend & open-source projects!</i>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:143C6E&height=100&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  <i>Open to software development opportunities and technical collaborations — feel free to connect via LinkedIn or email!</i>
+</p>
