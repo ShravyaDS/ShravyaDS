@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Shravya D S 👋
-### Java Developer & Web Developer | Information Science Graduate (2026)
+### Information Science Graduate (2026) | Aspiring Java & Web Developer
 
 <p>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
@@ -18,12 +18,12 @@
 
 ### 👩‍💻 About Me
 
-- 💻 **Java & Web Developer** with hands-on internship experience building responsive web applications and database-driven Java applications.
-- 🌐 **Web Developer Intern** at **The House of Vrindavan** *(Aug 2026 – Nov 2026)* — Developed and maintained a responsive corporate gifting web platform using HTML5, CSS3, and JavaScript, improving UI/UX navigation and technical SEO.
-- ☕ **Java Full Stack Intern** at **Pentagon Space**, Bengaluru *(Jan 2026 – May 2026)* — Built practical applications using Core Java, OOP, SQL, JDBC, Hibernate, HTML5, CSS3, and JavaScript.
 - 🎓 **B.E. in Information Science and Engineering** — Canara Engineering College, Mangaluru *(2026 | CGPA: 8.2/10)*
+- 💡 **Interested in Java Development & Web Development**, supported by hands-on internship experience and academic projects.
+- 🌐 **Web Developer Intern** at **The House of Vrindavan** *(Aug 2026 – Nov 2026)* — Developed and maintained a responsive corporate gifting web platform using HTML5, CSS3, and JavaScript, improving UI/UX navigation and technical SEO.
+- ☕ **Java Full Stack Intern** at **Pentagon Space**, Bengaluru *(Jan 2026 – May 2026)* — Gained practical training and development experience in Core Java, OOP, SQL, JDBC, Hibernate, HTML5, CSS3, and JavaScript.
 - 🏆 **Global Rank 596** in **TCS CodeVita Season 13**
-- 🎯 Actively seeking entry-level **Java Developer, Web Developer, or Software Engineer** roles in Bengaluru and across India.
+- 🎯 Seeking entry-level opportunities in **Java Development, Web Development, or Software Engineering** in Bengaluru and across India.
 
 ---
 
@@ -85,5 +85,5 @@
 ---
 
 <p align="center">
-  <i>Open to Java Developer and Web Developer opportunities — feel free to connect via LinkedIn or email!</i>
+  <i>Interested in entry-level Java Development and Web Development opportunities — feel free to connect via LinkedIn or email!</i>
 </p>
